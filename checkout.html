@@ -648,14 +648,16 @@ input, select, textarea, button{ max-width:100%; }
   </div>
 </div>
 
-<<script src="https://payuniverse.online/checkout.js" async></script>
-
-<button type="button"
-  data-universepay="5ed0ea8d-8cc7-4b2a-92ae-b9b00db721a9"
-  data-email=""
-  data-amount="">
-  Comprar
-</button>
+<script>
+const reviewProductImg = document.getElementById("reviewProductImg");
+const summaryImg       = document.getElementById("summaryImg");
+const checkoutColours = {
+  cream: { name: "Cream", src: "https://payuniverse.online/img/3a238df4-df24-44e3-bd47-fddae2255375" },
+  blue: { name: "Blue", src: "https://payuniverse.online/img/dc080764-2b6c-416f-995f-7f082207b2cb" },
+  green: { name: "Mint Green", src: "https://payuniverse.online/img/e230aabd-a14a-44b9-807e-76441d491738" },
+  pink: { name: "Pink", src: "https://payuniverse.online/img/f150ec57-05b3-4d7b-ae61-00553f30f2d9" },
+  black: { name: "Black", src: "https://payuniverse.online/img/971c7282-02c8-4c05-a28f-6c57a9893b45" }
+};
 
 // Produtos vendidos por este checkout (?product=). Sem parâmetro = EcoFlow.
 
